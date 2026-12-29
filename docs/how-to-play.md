@@ -10,11 +10,11 @@ Pick a street on the map, choose how rough you want it, and beat everybody on it
 |---|---|
 | **Walk** | Push the ring at the bottom left. |
 | **Turn and look** | Push the ring at the bottom right: further over turns you faster. You can also swipe anywhere above it. |
-| **Fire or swing** | Tap **FIRE** (it says **SWING** when you're holding something to hit with). |
+| **Fire or swing** | Tap **FIRE** (it says **SWING** when you're holding something to hit with, and **PUFF**, **ZAP** or **FLING** for some of the odder weapons). |
 | **Dodge** | Tap **DODGE** when somebody is about to strike. |
 | **Duck** | Tap **DUCK**. Low walls and barrels will hide you. |
 | **Throw a bottle** | Tap **THROW**. |
-| **Search, hide, open, shove** | Tap the orange button when it appears. |
+| **Search, hide, open, shove, pull a lever** | Tap the orange button when it appears. |
 | **Pause** | Tap the button in the top corner. |
 
 ### With a keyboard and mouse
@@ -26,7 +26,7 @@ Pick a street on the map, choose how rough you want it, and beat everybody on it
 | Fire or swing | Click |
 | Dodge | **Space** |
 | Duck | **C** |
-| Search, hide, open, shove | **E** |
+| Search, hide, open, shove, pull a lever | **E** |
 | Throw a bottle | **Q** |
 | Lantern, on dark streets | **F** |
 | Pause | **Esc** |
@@ -50,7 +50,7 @@ Pick a street on the map, choose how rough you want it, and beat everybody on it
 | **Apple pie** | Gives you back a heart. |
 | **Coins** | Spend them at the **General store** between streets. |
 
-In other towns they look different but do the same jobs: a wet fish, a rolling pin, a broom or a mop for the frying pan, and some very peculiar things for the guns.
+In other towns they look different but do the same jobs: a wet fish, a rolling pin, a hard banana, a plunger or a rubber chicken for the frying pan, and some very peculiar things for the guns.
 
 ## Staying free
 
